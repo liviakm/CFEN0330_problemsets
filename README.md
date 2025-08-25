@@ -1,2 +1,2 @@
-# CFEN0330_problemsets
+# CEN0330_problemsets
 Solutions for CEN0330 Problem Sets
